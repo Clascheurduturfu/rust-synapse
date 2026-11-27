@@ -1,0 +1,28 @@
+# Rust / build outputs
+target/
+tools/*/target/
+dist/
+out/
+*.exe
+*.pdb
+
+# Snapshots & temporary captures
+snapshots/
+*.snapshot.json
+
+# Raw reference screenshots & private machine research notes
+original/
+docs/VM_FAKE_DEVICE_FINDINGS.md
+docs/SYNAPSE_REA_FINDINGS.md
+docs/SYNAPSE_ASSETS.md
+docs/HID_PROBE_RESULTS.md
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log

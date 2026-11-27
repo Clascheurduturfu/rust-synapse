@@ -1,0 +1,22 @@
+[package]
+name = "rsyn-snapshot"
+version.workspace = true
+edition.workspace = true
+description = "Read-only USB descriptor and Razer vendor snapshot CLI compatible with razer-usbip-emu"
+
+[dependencies]
+rsyn-core = { path = "../rsyn-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(windows)'.dependencies]
+hidapi = { version = "2.6", default-features = false, features = ["windows-native"] }
+windows = { version = "0.62.2", features = [
+    "Win32_Foundation",
+    "Win32_Devices_DeviceAndDriverInstallation",
+    "Win32_Devices_HumanInterfaceDevice",
+    "Win32_Devices_Properties",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_IO",
+] }

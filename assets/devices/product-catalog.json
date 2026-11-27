@@ -1,0 +1,3179 @@
+{
+ "generated": "2026-11-24",
+ "source": "https://apps.razer.com/synapse/products/<id>/ui/manifest.json + .../mw/manifests/manifest-1.0.0.json",
+ "count": 265,
+ "products": [
+  {
+   "productId": 70,
+   "usbPids": [
+    "0046"
+   ],
+   "deviceName": "Razer Mamba TE",
+   "variants": [
+    "70_0"
+   ],
+   "catalogKey": "0x0046"
+  },
+  {
+   "productId": 80,
+   "usbPids": [
+    "0050"
+   ],
+   "deviceName": "Razer Naga Hex V2",
+   "variants": [
+    "80_0"
+   ],
+   "catalogKey": "0x0050"
+  },
+  {
+   "productId": 83,
+   "usbPids": [
+    "0053"
+   ],
+   "deviceName": "Razer Naga Chroma",
+   "variants": [
+    "83_0"
+   ],
+   "catalogKey": "0x0053"
+  },
+  {
+   "productId": 89,
+   "usbPids": [
+    "0059"
+   ],
+   "deviceName": "Razer Lancehead",
+   "variants": [
+    "89_0"
+   ],
+   "catalogKey": "0x0059"
+  },
+  {
+   "productId": 92,
+   "usbPids": [
+    "005c"
+   ],
+   "deviceName": "Razer Deathadder Elite",
+   "variants": [
+    "92_0",
+    "92_128",
+    "92_129",
+    "92_130"
+   ],
+   "catalogKey": "0x005c"
+  },
+  {
+   "productId": 96,
+   "usbPids": [
+    "0060"
+   ],
+   "deviceName": "Razer Lancehead TE",
+   "variants": [
+    "96_0",
+    "96_128",
+    "96_129",
+    "96_130"
+   ],
+   "catalogKey": "0x0060"
+  },
+  {
+   "productId": 98,
+   "usbPids": [
+    "0061",
+    "0062"
+   ],
+   "deviceName": "Razer Atheris",
+   "variants": [
+    "98_0",
+    "98_128",
+    "98_129",
+    "98_130",
+    "98_131"
+   ],
+   "catalogKey": "0x0062"
+  },
+  {
+   "productId": 99,
+   "usbPids": [
+    "0063"
+   ],
+   "deviceName": null,
+   "variants": [
+    "99_0"
+   ],
+   "catalogKey": "0x0063"
+  },
+  {
+   "productId": 100,
+   "usbPids": [
+    "0064"
+   ],
+   "deviceName": "Razer Basilisk",
+   "variants": [
+    "100_0",
+    "100_128",
+    "100_129"
+   ],
+   "catalogKey": "0x0064"
+  },
+  {
+   "productId": 101,
+   "usbPids": [
+    "0065"
+   ],
+   "deviceName": "Razer Basilisk",
+   "variants": [
+    "100_0",
+    "100_128",
+    "100_129",
+    "101_0",
+    "101_128"
+   ],
+   "catalogKey": "0x0065"
+  },
+  {
+   "productId": 103,
+   "usbPids": [
+    "0067"
+   ],
+   "deviceName": "RAZER NAGA TRINITY",
+   "variants": [
+    "103_0"
+   ],
+   "catalogKey": "0x0067"
+  },
+  {
+   "productId": 104,
+   "usbPids": [
+    "0068"
+   ],
+   "deviceName": "Razer Mamba Hyperflux",
+   "variants": [
+    "104_0",
+    "105_0"
+   ],
+   "catalogKey": "0x0068"
+  },
+  {
+   "productId": 105,
+   "usbPids": [
+    "0068"
+   ],
+   "deviceName": "Razer Mamba Hyperflux",
+   "variants": [
+    "104_0",
+    "105_0"
+   ],
+   "catalogKey": "0x0069"
+  },
+  {
+   "productId": 106,
+   "usbPids": [
+    "006a"
+   ],
+   "deviceName": "D.VA Razer Abyssus Elite",
+   "variants": [
+    "106_0"
+   ],
+   "catalogKey": "0x006a"
+  },
+  {
+   "productId": 107,
+   "usbPids": [
+    "006b"
+   ],
+   "deviceName": null,
+   "variants": [
+    "107_0"
+   ],
+   "catalogKey": "0x006b"
+  },
+  {
+   "productId": 108,
+   "usbPids": [
+    "006c"
+   ],
+   "deviceName": "Razer Mamba Elite",
+   "variants": [
+    "108_0"
+   ],
+   "catalogKey": "0x006c"
+  },
+  {
+   "productId": 110,
+   "usbPids": [
+    "006e"
+   ],
+   "deviceName": "Razer DeathAdder Essential",
+   "variants": [
+    "110_0"
+   ],
+   "catalogKey": "0x006e"
+  },
+  {
+   "productId": 112,
+   "usbPids": [
+    "006f",
+    "0070"
+   ],
+   "deviceName": "Razer Lancehead Wireless",
+   "variants": [
+    "112_0"
+   ],
+   "catalogKey": "0x0070"
+  },
+  {
+   "productId": 113,
+   "usbPids": [
+    "0071"
+   ],
+   "deviceName": "Razer DeathAdder Essential",
+   "variants": [
+    "113_0",
+    "113_128",
+    "113_129"
+   ],
+   "catalogKey": "0x0071"
+  },
+  {
+   "productId": 115,
+   "usbPids": [
+    "0072"
+   ],
+   "deviceName": "Razer Mamaba Wireless",
+   "variants": [
+    "115_0",
+    "115_128"
+   ],
+   "catalogKey": "0x0073"
+  },
+  {
+   "productId": 116,
+   "usbPids": [
+    "0074"
+   ],
+   "deviceName": null,
+   "variants": [
+    "116_0"
+   ],
+   "catalogKey": "0x0074"
+  },
+  {
+   "productId": 117,
+   "usbPids": [
+    "0075"
+   ],
+   "deviceName": "Razer Turret Mouse Xbox One Edition",
+   "variants": [
+    "117_0"
+   ],
+   "catalogKey": "0x0075"
+  },
+  {
+   "productId": 120,
+   "usbPids": [
+    "0078"
+   ],
+   "deviceName": "Razer Viper",
+   "variants": [
+    "120_0",
+    "120_130",
+    "120_131"
+   ],
+   "catalogKey": "0x0078"
+  },
+  {
+   "productId": 122,
+   "usbPids": [
+    "007a"
+   ],
+   "deviceName": "Razer Viper Ultimate",
+   "variants": [
+    "122_0",
+    "122_128",
+    "122_129",
+    "122_130",
+    "122_131",
+    "122_132"
+   ],
+   "catalogKey": "0x007a"
+  },
+  {
+   "productId": 124,
+   "usbPids": [
+    "007c",
+    "008e"
+   ],
+   "deviceName": "Razer DeathAdder V2 Pro",
+   "variants": [
+    "124_0",
+    "124_128"
+   ],
+   "catalogKey": "0x007c"
+  },
+  {
+   "productId": 126,
+   "usbPids": [
+    "007e"
+   ],
+   "deviceName": "Razer Mouse Dock",
+   "variants": [
+    "126_0",
+    "126_128",
+    "126_129",
+    "126_130",
+    "126_131",
+    "126_132"
+   ],
+   "catalogKey": "0x007e"
+  },
+  {
+   "productId": 128,
+   "usbPids": [
+    "0076",
+    "0077"
+   ],
+   "deviceName": "Razer Pro Click",
+   "variants": [
+    "128_0"
+   ],
+   "catalogKey": "0x0080"
+  },
+  {
+   "productId": 131,
+   "usbPids": [
+    "0082",
+    "0083"
+   ],
+   "deviceName": "Razer Basilisk X Hyperspeed",
+   "variants": [
+    "131_0",
+    "131_128",
+    "131_129"
+   ],
+   "catalogKey": "0x0083"
+  },
+  {
+   "productId": 132,
+   "usbPids": [
+    "0084"
+   ],
+   "deviceName": "RAZER DEATHADDER V2",
+   "variants": [
+    "132_0",
+    "132_128",
+    "132_129",
+    "132_130"
+   ],
+   "catalogKey": "0x0084"
+  },
+  {
+   "productId": 133,
+   "usbPids": [
+    "0085"
+   ],
+   "deviceName": "Razer Basilisk V2",
+   "variants": [
+    "133_0"
+   ],
+   "catalogKey": "0x0085"
+  },
+  {
+   "productId": 134,
+   "usbPids": [
+    "0086",
+    "0088"
+   ],
+   "deviceName": "Razer Basilisk Ultimate",
+   "variants": [
+    "134_0"
+   ],
+   "catalogKey": "0x0086"
+  },
+  {
+   "productId": 138,
+   "usbPids": [
+    "008a"
+   ],
+   "deviceName": "Razer Viper Mini",
+   "variants": [
+    "138_0",
+    "138_128",
+    "138_129",
+    "138_131",
+    "138_132"
+   ],
+   "catalogKey": "0x008a"
+  },
+  {
+   "productId": 140,
+   "usbPids": [
+    "008c"
+   ],
+   "deviceName": "Razer Deathadder V2 Lite",
+   "variants": [
+    "140_0",
+    "140_128",
+    "161_0"
+   ],
+   "catalogKey": "0x008c"
+  },
+  {
+   "productId": 141,
+   "usbPids": [
+    "008d"
+   ],
+   "deviceName": "Razer Naga Left Handed Edition",
+   "variants": [
+    "141_0"
+   ],
+   "catalogKey": "0x008d"
+  },
+  {
+   "productId": 143,
+   "usbPids": [
+    "008f",
+    "0092"
+   ],
+   "deviceName": "RAZER NAGA PRO",
+   "variants": [
+    "143_0"
+   ],
+   "catalogKey": "0x008f"
+  },
+  {
+   "productId": 145,
+   "usbPids": [
+    "0091"
+   ],
+   "deviceName": "Razer Viper 8Khz",
+   "variants": [
+    "145_0",
+    "145_129"
+   ],
+   "catalogKey": "0x0091"
+  },
+  {
+   "productId": 147,
+   "usbPids": [
+    "0093"
+   ],
+   "deviceName": "RAZER NAGA CLASSIC EDITION",
+   "variants": [
+    "147_0"
+   ],
+   "catalogKey": "0x0093"
+  },
+  {
+   "productId": 148,
+   "usbPids": [
+    "0094",
+    "0095"
+   ],
+   "deviceName": "Razer Orochi V2",
+   "variants": [
+    "148_0",
+    "148_128",
+    "148_129",
+    "148_130",
+    "148_131",
+    "148_132",
+    "148_133",
+    "148_134",
+    "148_135",
+    "148_136",
+    "148_138"
+   ],
+   "catalogKey": "0x0094"
+  },
+  {
+   "productId": 150,
+   "usbPids": [
+    "0096"
+   ],
+   "deviceName": "Razer Naga X",
+   "variants": [
+    "150_0"
+   ],
+   "catalogKey": "0x0096"
+  },
+  {
+   "productId": 152,
+   "usbPids": [
+    "0098"
+   ],
+   "deviceName": "Razer DeathAdder Essential",
+   "variants": [
+    "152_0",
+    "152_128",
+    "152_130",
+    "152_131",
+    "152_132",
+    "152_133",
+    "152_134",
+    "152_135",
+    "152_136",
+    "152_137",
+    "152_144",
+    "152_145"
+   ],
+   "catalogKey": "0x0098"
+  },
+  {
+   "productId": 153,
+   "usbPids": [
+    "0099"
+   ],
+   "deviceName": "Razer Basilisk V3",
+   "variants": [
+    "153_0",
+    "153_128"
+   ],
+   "catalogKey": "0x0099"
+  },
+  {
+   "productId": 154,
+   "usbPids": [
+    "009a",
+    "009b"
+   ],
+   "deviceName": null,
+   "variants": [
+    "154_0"
+   ],
+   "catalogKey": "0x009a"
+  },
+  {
+   "productId": 156,
+   "usbPids": [
+    "009c",
+    "009d"
+   ],
+   "deviceName": "Razer DeathAdder V2 X Hyperspeed",
+   "variants": [
+    "156_0",
+    "156_128"
+   ],
+   "catalogKey": "0x009c"
+  },
+  {
+   "productId": 158,
+   "usbPids": [
+    "009e",
+    "009f"
+   ],
+   "deviceName": "Razer Viper Mini Signature Edition",
+   "variants": [
+    "158_0",
+    "158_128"
+   ],
+   "catalogKey": "0x009e"
+  },
+  {
+   "productId": 161,
+   "usbPids": [
+    "00a1"
+   ],
+   "deviceName": "Razer Deathadder V2 Lite",
+   "variants": [
+    "140_0",
+    "140_128",
+    "161_0"
+   ],
+   "catalogKey": "0x00a1"
+  },
+  {
+   "productId": 162,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [],
+   "catalogKey": "0x00a2"
+  },
+  {
+   "productId": 163,
+   "usbPids": [
+    "00a3"
+   ],
+   "deviceName": "Razer Cobra",
+   "variants": [
+    "163_0",
+    "163_128",
+    "163_129",
+    "163_130",
+    "163_131",
+    "163_132",
+    "163_133",
+    "163_134"
+   ],
+   "catalogKey": "0x00a3"
+  },
+  {
+   "productId": 164,
+   "usbPids": [
+    "00a4"
+   ],
+   "deviceName": "Razer Mouse Dock Pro",
+   "variants": [
+    "164_0"
+   ],
+   "catalogKey": "0x00a4"
+  },
+  {
+   "productId": 165,
+   "usbPids": [
+    "00a5"
+   ],
+   "deviceName": "RAZER VIPER V2 PRO",
+   "variants": [
+    "165_0",
+    "165_128",
+    "165_130"
+   ],
+   "catalogKey": "0x00a5"
+  },
+  {
+   "productId": 167,
+   "usbPids": [
+    "00a7",
+    "00a9"
+   ],
+   "deviceName": "RAZER NAGA V2 PRO",
+   "variants": [
+    "167_0"
+   ],
+   "catalogKey": "0x00a7"
+  },
+  {
+   "productId": 170,
+   "usbPids": [
+    "00aa",
+    "00ac"
+   ],
+   "deviceName": "Razer Basilisk V3 Pro",
+   "variants": [
+    "170_0",
+    "170_128"
+   ],
+   "catalogKey": "0x00aa"
+  },
+  {
+   "productId": 175,
+   "usbPids": [
+    "00af",
+    "00b1"
+   ],
+   "deviceName": "Razer Cobra Pro",
+   "variants": [
+    "175_0",
+    "175_128"
+   ],
+   "catalogKey": "0x00af"
+  },
+  {
+   "productId": 178,
+   "usbPids": [
+    "00b2"
+   ],
+   "deviceName": "Razer DeathAdder V3",
+   "variants": [
+    "178_0"
+   ],
+   "catalogKey": "0x00b2"
+  },
+  {
+   "productId": 179,
+   "usbPids": [
+    "00b3"
+   ],
+   "deviceName": "HyperPolling Wireless Dongle",
+   "variants": [
+    "179_0"
+   ],
+   "catalogKey": "0x00b3"
+  },
+  {
+   "productId": 180,
+   "usbPids": [
+    "00b4",
+    "00b5"
+   ],
+   "deviceName": "Razer Naga V2 Hyperspeed",
+   "variants": [
+    "180_0"
+   ],
+   "catalogKey": "0x00b4"
+  },
+  {
+   "productId": 182,
+   "usbPids": [
+    "00b6"
+   ],
+   "deviceName": "Razer DeathAdder V3 Pro",
+   "variants": [
+    "182_0",
+    "182_128",
+    "182_129",
+    "182_130",
+    "182_131",
+    "182_132"
+   ],
+   "catalogKey": "0x00b6"
+  },
+  {
+   "productId": 184,
+   "usbPids": [
+    "00b8"
+   ],
+   "deviceName": "Razer Viper V3 HyperSpeed",
+   "variants": [
+    "184_0"
+   ],
+   "catalogKey": "0x00b8"
+  },
+  {
+   "productId": 185,
+   "usbPids": [
+    "00b9"
+   ],
+   "deviceName": "Razer Basilisk V3 X Hyperspeed",
+   "variants": [
+    "185_0",
+    "185_128"
+   ],
+   "catalogKey": "0x00b9"
+  },
+  {
+   "productId": 190,
+   "usbPids": [
+    "00be"
+   ],
+   "deviceName": "Razer DeathAdder V4 Pro",
+   "variants": [
+    "190_0"
+   ],
+   "catalogKey": "0x00be"
+  },
+  {
+   "productId": 192,
+   "usbPids": [
+    "00c0"
+   ],
+   "deviceName": "Razer Viper V3 Pro",
+   "variants": [
+    "192_0",
+    "192_128",
+    "192_129",
+    "192_130",
+    "192_131",
+    "192_132",
+    "192_133",
+    "192_134",
+    "192_135"
+   ],
+   "catalogKey": "0x00c0"
+  },
+  {
+   "productId": 194,
+   "usbPids": [
+    "00c2"
+   ],
+   "deviceName": "Razer DeathAdder V3 Pro Hyperpolling Technology",
+   "variants": [
+    "194_0",
+    "194_128"
+   ],
+   "catalogKey": "0x00c2"
+  },
+  {
+   "productId": 196,
+   "usbPids": [
+    "00c4",
+    "00c5"
+   ],
+   "deviceName": "Razer DeathAdder V3 HyperSpeed",
+   "variants": [
+    "196_0"
+   ],
+   "catalogKey": "0x00c4"
+  },
+  {
+   "productId": 199,
+   "usbPids": [
+    "00c7",
+    "00c9"
+   ],
+   "deviceName": "Eden",
+   "variants": [
+    "199_0"
+   ],
+   "catalogKey": "0x00c7"
+  },
+  {
+   "productId": 203,
+   "usbPids": [
+    "00cb"
+   ],
+   "deviceName": "Razer Basilisk V3 35K",
+   "variants": [
+    "203_0"
+   ],
+   "catalogKey": "0x00cb"
+  },
+  {
+   "productId": 204,
+   "usbPids": [],
+   "deviceName": "Razer Basilisk V3 Pro 35K",
+   "variants": [
+    "204_0",
+    "204_128"
+   ],
+   "catalogKey": "0x00cc"
+  },
+  {
+   "productId": 207,
+   "usbPids": [
+    "00cf"
+   ],
+   "deviceName": "HyperFlux V2 Hard Edition",
+   "variants": [
+    "207_0",
+    "207_128"
+   ],
+   "catalogKey": "0x00cf"
+  },
+  {
+   "productId": 208,
+   "usbPids": [
+    "00d0",
+    "00d2"
+   ],
+   "deviceName": "Razer Pro Click V2",
+   "variants": [
+    "208_0"
+   ],
+   "catalogKey": "0x00d0"
+  },
+  {
+   "productId": 211,
+   "usbPids": [
+    "00c9",
+    "00d3",
+    "00d5"
+   ],
+   "deviceName": "Razer Basilisk Mobile",
+   "variants": [
+    "211_0"
+   ],
+   "catalogKey": "0x00d3"
+  },
+  {
+   "productId": 214,
+   "usbPids": [
+    "00d6",
+    "00d8"
+   ],
+   "deviceName": "Razer Basilisk V3 Pro 35K Phantom Green Edition",
+   "variants": [
+    "214_0",
+    "214_128",
+    "214_129"
+   ],
+   "catalogKey": "0x00d6"
+  },
+  {
+   "productId": 218,
+   "usbPids": [
+    "00da",
+    "00dc"
+   ],
+   "deviceName": "Razer Cobra HyperSpeed",
+   "variants": [
+    "218_0"
+   ],
+   "catalogKey": "0x00da"
+  },
+  {
+   "productId": 221,
+   "usbPids": [
+    "00dd"
+   ],
+   "deviceName": "Razer Boomslang 20th Anniversary Edition",
+   "variants": [
+    "221_0"
+   ],
+   "catalogKey": "0x00dd"
+  },
+  {
+   "productId": 222,
+   "usbPids": [
+    "00c0"
+   ],
+   "deviceName": "Razer Viper V3 Pro SE",
+   "variants": [
+    "222_0",
+    "222_128",
+    "222_129",
+    "222_130",
+    "222_131",
+    "222_132"
+   ],
+   "catalogKey": "0x00de"
+  },
+  {
+   "productId": 224,
+   "usbPids": [],
+   "deviceName": "Razer Orochi V2",
+   "variants": [
+    "224_0",
+    "224_128",
+    "224_129"
+   ],
+   "catalogKey": "0x00e0"
+  },
+  {
+   "productId": 226,
+   "usbPids": [
+    "00e2",
+    "00e4"
+   ],
+   "deviceName": "Razer Basilisk V4 Pro",
+   "variants": [
+    "226_0",
+    "226_128"
+   ],
+   "catalogKey": "0x00e2"
+  },
+  {
+   "productId": 229,
+   "usbPids": [
+    "00e5"
+   ],
+   "deviceName": "Razer Viper V4 Pro",
+   "variants": [
+    "229_0",
+    "229_128",
+    "229_129",
+    "229_130",
+    "229_131",
+    "229_132",
+    "229_133",
+    "229_134"
+   ],
+   "catalogKey": "0x00e5"
+  },
+  {
+   "productId": 231,
+   "usbPids": [
+    "00e7",
+    "00e9"
+   ],
+   "deviceName": "RAZER NAGA V3 PRO",
+   "variants": [
+    "231_0"
+   ],
+   "catalogKey": "0x00e7"
+  },
+  {
+   "productId": 235,
+   "usbPids": [
+    "00eb",
+    "00ec"
+   ],
+   "deviceName": "Razer Basilisk V4 HyperSpeed",
+   "variants": [
+    "235_0",
+    "235_128"
+   ],
+   "catalogKey": "0x00eb"
+  },
+  {
+   "productId": 239,
+   "usbPids": [
+    "00e5",
+    "00ef"
+   ],
+   "deviceName": "Razer DeathAdder V4 Pro Carbon Fiber Edition",
+   "variants": [
+    "239_0"
+   ],
+   "catalogKey": "0x00ef"
+  },
+  {
+   "productId": 241,
+   "usbPids": [
+    "00f1"
+   ],
+   "deviceName": "Razer Mouse Dock V2 Pro",
+   "variants": [
+    "241_0"
+   ],
+   "catalogKey": "0x00f1"
+  },
+  {
+   "productId": 515,
+   "usbPids": [
+    "0203"
+   ],
+   "deviceName": "Razer Blackwidow Chroma",
+   "variants": [
+    "515_0",
+    "515_1",
+    "515_2",
+    "515_3"
+   ],
+   "catalogKey": "0x0203"
+  },
+  {
+   "productId": 521,
+   "usbPids": [
+    "0209"
+   ],
+   "deviceName": null,
+   "variants": [
+    "521_0",
+    "521_1",
+    "521_128",
+    "521_129",
+    "521_130",
+    "521_131"
+   ],
+   "catalogKey": "0x0209"
+  },
+  {
+   "productId": 529,
+   "usbPids": [
+    "0211"
+   ],
+   "deviceName": null,
+   "variants": [
+    "529_0",
+    "529_1"
+   ],
+   "catalogKey": "0x0211"
+  },
+  {
+   "productId": 534,
+   "usbPids": [
+    "0216"
+   ],
+   "deviceName": null,
+   "variants": [
+    "534_0",
+    "534_128",
+    "534_129",
+    "534_130"
+   ],
+   "catalogKey": "0x0216"
+  },
+  {
+   "productId": 542,
+   "usbPids": [
+    "021e"
+   ],
+   "deviceName": null,
+   "variants": [
+    "542_0",
+    "542_128",
+    "542_129"
+   ],
+   "catalogKey": "0x021e"
+  },
+  {
+   "productId": 545,
+   "usbPids": [
+    "0221"
+   ],
+   "deviceName": null,
+   "variants": [],
+   "catalogKey": "0x0221"
+  },
+  {
+   "productId": 550,
+   "usbPids": [
+    "0226"
+   ],
+   "deviceName": "Razer Huntsman Elite",
+   "variants": [
+    "550_0",
+    "550_128"
+   ],
+   "catalogKey": "0x0226"
+  },
+  {
+   "productId": 551,
+   "usbPids": [
+    "0227"
+   ],
+   "deviceName": null,
+   "variants": [
+    "551_0",
+    "551_128",
+    "551_129",
+    "551_130",
+    "551_131"
+   ],
+   "catalogKey": "0x0227"
+  },
+  {
+   "productId": 552,
+   "usbPids": [
+    "0228"
+   ],
+   "deviceName": "Razer Blackwidow Elite",
+   "variants": [
+    "552_0",
+    "552_128",
+    "552_129"
+   ],
+   "catalogKey": "0x0228"
+  },
+  {
+   "productId": 554,
+   "usbPids": [
+    "022a"
+   ],
+   "deviceName": null,
+   "variants": [
+    "554_0",
+    "554_128"
+   ],
+   "catalogKey": "0x022a"
+  },
+  {
+   "productId": 555,
+   "usbPids": [
+    "022b"
+   ],
+   "deviceName": null,
+   "variants": [
+    "555_0"
+   ],
+   "catalogKey": "0x022b"
+  },
+  {
+   "productId": 556,
+   "usbPids": [
+    "022c"
+   ],
+   "deviceName": null,
+   "variants": [
+    "556_0"
+   ],
+   "catalogKey": "0x022c"
+  },
+  {
+   "productId": 563,
+   "usbPids": [
+    "0233"
+   ],
+   "deviceName": null,
+   "variants": [
+    "563_0",
+    "563_129"
+   ],
+   "catalogKey": "0x0233"
+  },
+  {
+   "productId": 564,
+   "usbPids": [
+    "0234"
+   ],
+   "deviceName": null,
+   "variants": [
+    "564_0"
+   ],
+   "catalogKey": "0x0234"
+  },
+  {
+   "productId": 565,
+   "usbPids": [
+    "0235"
+   ],
+   "deviceName": null,
+   "variants": [
+    "565_0",
+    "565_128",
+    "565_129"
+   ],
+   "catalogKey": "0x0235"
+  },
+  {
+   "productId": 567,
+   "usbPids": [
+    "0237"
+   ],
+   "deviceName": "Razer Blackwidow Essential",
+   "variants": [
+    "567_0",
+    "567_130",
+    "567_131"
+   ],
+   "catalogKey": "0x0237"
+  },
+  {
+   "productId": 569,
+   "usbPids": [
+    "0239"
+   ],
+   "deviceName": null,
+   "variants": [
+    "569_0",
+    "569_128"
+   ],
+   "catalogKey": "0x0239"
+  },
+  {
+   "productId": 570,
+   "usbPids": [
+    "023a"
+   ],
+   "deviceName": null,
+   "variants": [
+    "570_0",
+    "570_129"
+   ],
+   "catalogKey": "0x023a"
+  },
+  {
+   "productId": 571,
+   "usbPids": [
+    "023b"
+   ],
+   "deviceName": null,
+   "variants": [
+    "571_0"
+   ],
+   "catalogKey": "0x023b"
+  },
+  {
+   "productId": 574,
+   "usbPids": [
+    "023e",
+    "0904"
+   ],
+   "deviceName": "Turret Keyboard Xbox One Edition",
+   "variants": [
+    "574_0"
+   ],
+   "catalogKey": "0x023e"
+  },
+  {
+   "productId": 575,
+   "usbPids": [
+    "023f"
+   ],
+   "deviceName": null,
+   "variants": [
+    "575_0"
+   ],
+   "catalogKey": "0x023f"
+  },
+  {
+   "productId": 576,
+   "usbPids": [
+    "0240"
+   ],
+   "deviceName": null,
+   "variants": [
+    "576_0"
+   ],
+   "catalogKey": "0x0240"
+  },
+  {
+   "productId": 577,
+   "usbPids": [
+    "0241"
+   ],
+   "deviceName": null,
+   "variants": [
+    "577_0",
+    "577_128",
+    "577_129",
+    "577_130"
+   ],
+   "catalogKey": "0x0241"
+  },
+  {
+   "productId": 579,
+   "usbPids": [
+    "0243"
+   ],
+   "deviceName": null,
+   "variants": [
+    "579_0",
+    "579_128"
+   ],
+   "catalogKey": "0x0243"
+  },
+  {
+   "productId": 580,
+   "usbPids": [
+    "0244"
+   ],
+   "deviceName": "Tartarus Pro",
+   "variants": [
+    "580_0",
+    "580_128"
+   ],
+   "catalogKey": "0x0244"
+  },
+  {
+   "productId": 581,
+   "usbPids": [
+    "0245"
+   ],
+   "deviceName": null,
+   "variants": [
+    "581_0",
+    "581_129"
+   ],
+   "catalogKey": "0x0245"
+  },
+  {
+   "productId": 582,
+   "usbPids": [
+    "0246"
+   ],
+   "deviceName": null,
+   "variants": [
+    "582_0",
+    "582_128"
+   ],
+   "catalogKey": "0x0246"
+  },
+  {
+   "productId": 585,
+   "usbPids": [
+    "0248",
+    "0249"
+   ],
+   "deviceName": null,
+   "variants": [
+    "585_0"
+   ],
+   "catalogKey": "0x0249"
+  },
+  {
+   "productId": 586,
+   "usbPids": [
+    "024a"
+   ],
+   "deviceName": "Razer Blade Stealth 13",
+   "variants": [
+    "586_0",
+    "586_129"
+   ],
+   "catalogKey": "0x024a"
+  },
+  {
+   "productId": 587,
+   "usbPids": [
+    "024b"
+   ],
+   "deviceName": "Razer Blade 15 Advanced Model",
+   "variants": [
+    "587_0"
+   ],
+   "catalogKey": "0x024b"
+  },
+  {
+   "productId": 588,
+   "usbPids": [
+    "024c"
+   ],
+   "deviceName": null,
+   "variants": [
+    "588_0"
+   ],
+   "catalogKey": "0x024c"
+  },
+  {
+   "productId": 589,
+   "usbPids": [
+    "024d"
+   ],
+   "deviceName": "Razer Blade 15 Studio Edition",
+   "variants": [
+    "589_0",
+    "589_129"
+   ],
+   "catalogKey": "0x024d"
+  },
+  {
+   "productId": 590,
+   "usbPids": [
+    "024e"
+   ],
+   "deviceName": null,
+   "variants": [
+    "590_0",
+    "590_128",
+    "590_129",
+    "590_130",
+    "590_131",
+    "590_132",
+    "590_133",
+    "590_134"
+   ],
+   "catalogKey": "0x024e"
+  },
+  {
+   "productId": 591,
+   "usbPids": [
+    "024f"
+   ],
+   "deviceName": null,
+   "variants": [
+    "591_0",
+    "591_128",
+    "591_129",
+    "591_130",
+    "591_131",
+    "591_132"
+   ],
+   "catalogKey": "0x024f"
+  },
+  {
+   "productId": 592,
+   "usbPids": [
+    "0250"
+   ],
+   "deviceName": null,
+   "variants": [
+    "592_0"
+   ],
+   "catalogKey": "0x0250"
+  },
+  {
+   "productId": 593,
+   "usbPids": [
+    "0251"
+   ],
+   "deviceName": null,
+   "variants": [
+    "593_0",
+    "593_129"
+   ],
+   "catalogKey": "0x0251"
+  },
+  {
+   "productId": 594,
+   "usbPids": [
+    "0252"
+   ],
+   "deviceName": "Razer Blade Stealth 13 Base Model",
+   "variants": [
+    "594_0"
+   ],
+   "catalogKey": "0x0252"
+  },
+  {
+   "productId": 595,
+   "usbPids": [
+    "0253"
+   ],
+   "deviceName": null,
+   "variants": [
+    "595_0",
+    "595_129"
+   ],
+   "catalogKey": "0x0253"
+  },
+  {
+   "productId": 597,
+   "usbPids": [
+    "0255"
+   ],
+   "deviceName": "Razer Blade 15 Base Model",
+   "variants": [
+    "597_0",
+    "597_128",
+    "597_129"
+   ],
+   "catalogKey": "0x0255"
+  },
+  {
+   "productId": 598,
+   "usbPids": [
+    "0256"
+   ],
+   "deviceName": null,
+   "variants": [
+    "598_0"
+   ],
+   "catalogKey": "0x0256"
+  },
+  {
+   "productId": 599,
+   "usbPids": [
+    "0257"
+   ],
+   "deviceName": null,
+   "variants": [
+    "599_0",
+    "599_128",
+    "599_129",
+    "599_130",
+    "599_131",
+    "599_132"
+   ],
+   "catalogKey": "0x0257"
+  },
+  {
+   "productId": 600,
+   "usbPids": [
+    "0258",
+    "0271",
+    "0272"
+   ],
+   "deviceName": "Razer BlackWidow V3 Mini HyperSpeed",
+   "variants": [
+    "600_0",
+    "600_128",
+    "600_129",
+    "600_130"
+   ],
+   "catalogKey": "0x0258"
+  },
+  {
+   "productId": 601,
+   "usbPids": [
+    "0259"
+   ],
+   "deviceName": null,
+   "variants": [
+    "601_0"
+   ],
+   "catalogKey": "0x0259"
+  },
+  {
+   "productId": 602,
+   "usbPids": [
+    "025a",
+    "025b",
+    "025c"
+   ],
+   "deviceName": "Blackwidow V3 Pro",
+   "variants": [
+    "602_0",
+    "602_128"
+   ],
+   "catalogKey": "0x025a"
+  },
+  {
+   "productId": 605,
+   "usbPids": [
+    "025d"
+   ],
+   "deviceName": "Razer Ornata V2",
+   "variants": [
+    "605_0",
+    "605_128"
+   ],
+   "catalogKey": "0x025d"
+  },
+  {
+   "productId": 606,
+   "usbPids": [
+    "025e"
+   ],
+   "deviceName": "RAZER CYNOSA V2",
+   "variants": [
+    "606_0"
+   ],
+   "catalogKey": "0x025e"
+  },
+  {
+   "productId": 614,
+   "usbPids": [
+    "0266"
+   ],
+   "deviceName": null,
+   "variants": [
+    "614_0"
+   ],
+   "catalogKey": "0x0266"
+  },
+  {
+   "productId": 616,
+   "usbPids": [
+    "0268"
+   ],
+   "deviceName": "Razer Blade 15 Base Model",
+   "variants": [
+    "616_0"
+   ],
+   "catalogKey": "0x0268"
+  },
+  {
+   "productId": 617,
+   "usbPids": [
+    "0269"
+   ],
+   "deviceName": null,
+   "variants": [
+    "617_0",
+    "617_128",
+    "617_129",
+    "617_130"
+   ],
+   "catalogKey": "0x0269"
+  },
+  {
+   "productId": 618,
+   "usbPids": [
+    "026a"
+   ],
+   "deviceName": null,
+   "variants": [
+    "618_0",
+    "618_128"
+   ],
+   "catalogKey": "0x026a"
+  },
+  {
+   "productId": 619,
+   "usbPids": [
+    "026b"
+   ],
+   "deviceName": null,
+   "variants": [
+    "619_0",
+    "619_128",
+    "619_129",
+    "619_130",
+    "619_132"
+   ],
+   "catalogKey": "0x026b"
+  },
+  {
+   "productId": 620,
+   "usbPids": [
+    "026c"
+   ],
+   "deviceName": "Razer Huntsman V2",
+   "variants": [
+    "620_0",
+    "620_128",
+    "620_129"
+   ],
+   "catalogKey": "0x026c"
+  },
+  {
+   "productId": 621,
+   "usbPids": [
+    "026d"
+   ],
+   "deviceName": null,
+   "variants": [
+    "621_0"
+   ],
+   "catalogKey": "0x026d"
+  },
+  {
+   "productId": 622,
+   "usbPids": [
+    "026e"
+   ],
+   "deviceName": null,
+   "variants": [
+    "622_0"
+   ],
+   "catalogKey": "0x026e"
+  },
+  {
+   "productId": 623,
+   "usbPids": [
+    "026f"
+   ],
+   "deviceName": "Razer Blade 15 Base Model",
+   "variants": [
+    "623_0"
+   ],
+   "catalogKey": "0x026f"
+  },
+  {
+   "productId": 624,
+   "usbPids": [
+    "0270"
+   ],
+   "deviceName": null,
+   "variants": [
+    "624_0"
+   ],
+   "catalogKey": "0x0270"
+  },
+  {
+   "productId": 630,
+   "usbPids": [
+    "0276"
+   ],
+   "deviceName": null,
+   "variants": [
+    "630_0",
+    "630_129"
+   ],
+   "catalogKey": "0x0276"
+  },
+  {
+   "productId": 631,
+   "usbPids": [
+    "0277",
+    "0278",
+    "027b"
+   ],
+   "deviceName": null,
+   "variants": [
+    "631_0"
+   ],
+   "catalogKey": "0x0277"
+  },
+  {
+   "productId": 633,
+   "usbPids": [
+    "0279"
+   ],
+   "deviceName": null,
+   "variants": [
+    "633_0"
+   ],
+   "catalogKey": "0x0279"
+  },
+  {
+   "productId": 634,
+   "usbPids": [
+    "027a"
+   ],
+   "deviceName": null,
+   "variants": [
+    "634_0"
+   ],
+   "catalogKey": "0x027a"
+  },
+  {
+   "productId": 642,
+   "usbPids": [
+    "0282"
+   ],
+   "deviceName": null,
+   "variants": [
+    "642_0"
+   ],
+   "catalogKey": "0x0282"
+  },
+  {
+   "productId": 647,
+   "usbPids": [
+    "0287"
+   ],
+   "deviceName": null,
+   "variants": [
+    "647_0",
+    "647_128",
+    "647_129"
+   ],
+   "catalogKey": "0x0287"
+  },
+  {
+   "productId": 650,
+   "usbPids": [
+    "028a"
+   ],
+   "deviceName": null,
+   "variants": [
+    "650_0",
+    "650_129"
+   ],
+   "catalogKey": "0x028a"
+  },
+  {
+   "productId": 651,
+   "usbPids": [
+    "028b"
+   ],
+   "deviceName": null,
+   "variants": [
+    "651_0",
+    "651_128"
+   ],
+   "catalogKey": "0x028b"
+  },
+  {
+   "productId": 652,
+   "usbPids": [
+    "028c"
+   ],
+   "deviceName": null,
+   "variants": [
+    "652_0",
+    "652_128",
+    "652_129"
+   ],
+   "catalogKey": "0x028c"
+  },
+  {
+   "productId": 653,
+   "usbPids": [
+    "028d"
+   ],
+   "deviceName": "Blackwidow V4 Pro",
+   "variants": [
+    "653_0",
+    "653_128",
+    "653_129",
+    "653_130"
+   ],
+   "catalogKey": "0x028d"
+  },
+  {
+   "productId": 654,
+   "usbPids": [
+    "028e"
+   ],
+   "deviceName": null,
+   "variants": [
+    "654_0"
+   ],
+   "catalogKey": "0x028e"
+  },
+  {
+   "productId": 655,
+   "usbPids": [
+    "028f"
+   ],
+   "deviceName": "Razer Ornata V3",
+   "variants": [
+    "655_0"
+   ],
+   "catalogKey": "0x028f"
+  },
+  {
+   "productId": 658,
+   "usbPids": [
+    "0290",
+    "0291",
+    "0292"
+   ],
+   "deviceName": "Razer DeathStalker V2 Pro",
+   "variants": [
+    "658_0",
+    "658_128",
+    "658_129",
+    "658_130"
+   ],
+   "catalogKey": "0x0292"
+  },
+  {
+   "productId": 659,
+   "usbPids": [
+    "0293"
+   ],
+   "deviceName": null,
+   "variants": [
+    "659_0",
+    "659_128",
+    "659_129",
+    "659_130",
+    "659_131",
+    "659_132",
+    "659_133"
+   ],
+   "catalogKey": "0x0293"
+  },
+  {
+   "productId": 660,
+   "usbPids": [
+    "0294"
+   ],
+   "deviceName": "Razer Ornata V3",
+   "variants": [
+    "660_0"
+   ],
+   "catalogKey": "0x0294"
+  },
+  {
+   "productId": 661,
+   "usbPids": [
+    "0295"
+   ],
+   "deviceName": "Razer DeathStalker V2 Pro",
+   "variants": [
+    "661_0",
+    "661_128"
+   ],
+   "catalogKey": "0x0295"
+  },
+  {
+   "productId": 664,
+   "usbPids": [
+    "0296",
+    "0297",
+    "0298"
+   ],
+   "deviceName": "Razer DeathStalker V2 Pro Tenkeyless",
+   "variants": [
+    "664_0",
+    "664_128",
+    "664_130"
+   ],
+   "catalogKey": "0x0298"
+  },
+  {
+   "productId": 669,
+   "usbPids": [
+    "029d"
+   ],
+   "deviceName": null,
+   "variants": [
+    "669_0",
+    "669_129"
+   ],
+   "catalogKey": "0x029d"
+  },
+  {
+   "productId": 670,
+   "usbPids": [
+    "029e"
+   ],
+   "deviceName": null,
+   "variants": [
+    "670_0"
+   ],
+   "catalogKey": "0x029e"
+  },
+  {
+   "productId": 671,
+   "usbPids": [
+    "029f"
+   ],
+   "deviceName": "Razer Blade 16",
+   "variants": [
+    "671_0",
+    "671_129",
+    "671_131"
+   ],
+   "catalogKey": "0x029f"
+  },
+  {
+   "productId": 672,
+   "usbPids": [
+    "02a0"
+   ],
+   "deviceName": "Razer Blade 18",
+   "variants": [
+    "672_0",
+    "672_128"
+   ],
+   "catalogKey": "0x02a0"
+  },
+  {
+   "productId": 673,
+   "usbPids": [
+    "02a1"
+   ],
+   "deviceName": "Razer Ornata V3",
+   "variants": [
+    "673_0"
+   ],
+   "catalogKey": "0x02a1"
+  },
+  {
+   "productId": 674,
+   "usbPids": [
+    "02a2"
+   ],
+   "deviceName": "Razer Ornata V3",
+   "variants": [
+    "674_0",
+    "674_128"
+   ],
+   "catalogKey": "0x02a2"
+  },
+  {
+   "productId": 675,
+   "usbPids": [
+    "02a3"
+   ],
+   "deviceName": "Razer Ornata V3 Tenkeyless",
+   "variants": [
+    "675_0",
+    "675_128",
+    "675_129",
+    "675_130",
+    "675_131",
+    "675_132",
+    "675_133",
+    "675_134",
+    "675_135",
+    "675_136",
+    "675_137"
+   ],
+   "catalogKey": "0x02a3"
+  },
+  {
+   "productId": 677,
+   "usbPids": [
+    "02a5"
+   ],
+   "deviceName": null,
+   "variants": [
+    "677_0",
+    "677_128",
+    "677_129",
+    "677_130",
+    "677_131",
+    "677_132",
+    "677_133",
+    "677_134"
+   ],
+   "catalogKey": "0x02a5"
+  },
+  {
+   "productId": 678,
+   "usbPids": [
+    "02a6"
+   ],
+   "deviceName": null,
+   "variants": [
+    "678_0"
+   ],
+   "catalogKey": "0x02a6"
+  },
+  {
+   "productId": 679,
+   "usbPids": [
+    "02a7"
+   ],
+   "deviceName": null,
+   "variants": [
+    "679_0",
+    "679_128",
+    "679_130"
+   ],
+   "catalogKey": "0x02a7"
+  },
+  {
+   "productId": 688,
+   "usbPids": [
+    "02b0"
+   ],
+   "deviceName": null,
+   "variants": [
+    "688_0",
+    "688_128"
+   ],
+   "catalogKey": "0x02b0"
+  },
+  {
+   "productId": 689,
+   "usbPids": [
+    "02b1"
+   ],
+   "deviceName": "RAZER HUNTSMAN V3 X TENKEYLESS",
+   "variants": [
+    "689_0",
+    "689_128"
+   ],
+   "catalogKey": "0x02b1"
+  },
+  {
+   "productId": 691,
+   "usbPids": [
+    "02b3",
+    "02b4",
+    "02b5"
+   ],
+   "deviceName": "Blackwidow V4 Pro 75%",
+   "variants": [
+    "691_0"
+   ],
+   "catalogKey": "0x02b3"
+  },
+  {
+   "productId": 694,
+   "usbPids": [
+    "02b6"
+   ],
+   "deviceName": "Razer Blade 14",
+   "variants": [
+    "694_0",
+    "694_129"
+   ],
+   "catalogKey": "0x02b6"
+  },
+  {
+   "productId": 695,
+   "usbPids": [],
+   "deviceName": "Razer Blade 16",
+   "variants": [
+    "695_0",
+    "695_129"
+   ],
+   "catalogKey": "0x02b7"
+  },
+  {
+   "productId": 696,
+   "usbPids": [
+    "02b8"
+   ],
+   "deviceName": "Razer Blade 18",
+   "variants": [
+    "696_0",
+    "696_129"
+   ],
+   "catalogKey": "0x02b8"
+  },
+  {
+   "productId": 697,
+   "usbPids": [],
+   "deviceName": "Razer BlackWidow V3 Mini HyperSpeed",
+   "variants": [
+    "697_0"
+   ],
+   "catalogKey": "0x02b9"
+  },
+  {
+   "productId": 708,
+   "usbPids": [
+    "02c2",
+    "02c3",
+    "02c4"
+   ],
+   "deviceName": "Razer Pro Type Ergo",
+   "variants": [
+    "708_0"
+   ],
+   "catalogKey": "0x02c4"
+  },
+  {
+   "productId": 709,
+   "usbPids": [
+    "02c5"
+   ],
+   "deviceName": "Razer Blade 14",
+   "variants": [
+    "709_0",
+    "709_129"
+   ],
+   "catalogKey": "0x02c5"
+  },
+  {
+   "productId": 710,
+   "usbPids": [],
+   "deviceName": "Razer Blade 16",
+   "variants": [
+    "710_0",
+    "710_129"
+   ],
+   "catalogKey": "0x02c6"
+  },
+  {
+   "productId": 711,
+   "usbPids": [
+    "02c7"
+   ],
+   "deviceName": "Razer Blade 18",
+   "variants": [
+    "711_0"
+   ],
+   "catalogKey": "0x02c7"
+  },
+  {
+   "productId": 716,
+   "usbPids": [
+    "02c9",
+    "02ca",
+    "02cc"
+   ],
+   "deviceName": "Razer BlackWidow V4 Low-profile HyperSpeed",
+   "variants": [
+    "716_0",
+    "716_128",
+    "716_129",
+    "716_130"
+   ],
+   "catalogKey": "0x02cc"
+  },
+  {
+   "productId": 717,
+   "usbPids": [],
+   "deviceName": "Razer Joro",
+   "variants": [
+    "717_0"
+   ],
+   "catalogKey": "0x02cd"
+  },
+  {
+   "productId": 719,
+   "usbPids": [
+    "02cf"
+   ],
+   "deviceName": "Razer Huntsman V3 Pro 8KHz",
+   "variants": [
+    "719_0"
+   ],
+   "catalogKey": "0x02cf"
+  },
+  {
+   "productId": 720,
+   "usbPids": [
+    "02d0"
+   ],
+   "deviceName": "Razer Huntsman V3 Pro Tenkeyless 8KHz",
+   "variants": [
+    "720_0",
+    "720_128",
+    "720_129",
+    "720_130",
+    "720_131"
+   ],
+   "catalogKey": "0x02d0"
+  },
+  {
+   "productId": 721,
+   "usbPids": [
+    "02d1"
+   ],
+   "deviceName": "Razer Huntsman V3 Pro Mini 8KHz",
+   "variants": [
+    "721_0"
+   ],
+   "catalogKey": "0x02d1"
+  },
+  {
+   "productId": 724,
+   "usbPids": [
+    "02d2",
+    "02d3",
+    "02d4"
+   ],
+   "deviceName": "BlackWidow V4 Low-profile Tenkeyless HyperSpeed",
+   "variants": [
+    "724_0",
+    "724_128",
+    "724_129"
+   ],
+   "catalogKey": "0x02d4"
+  },
+  {
+   "productId": 727,
+   "usbPids": [
+    "02d5",
+    "02d6",
+    "02d7"
+   ],
+   "deviceName": "Razer BlackWidow V4 Tenkeyless HyperSpeed",
+   "variants": [
+    "727_0",
+    "727_129",
+    "727_130",
+    "727_131",
+    "727_132",
+    "727_133"
+   ],
+   "catalogKey": "0x02d7"
+  },
+  {
+   "productId": 728,
+   "usbPids": [
+    "02d8"
+   ],
+   "deviceName": "Razer Huntsman Signature Editon",
+   "variants": [
+    "728_0"
+   ],
+   "catalogKey": "0x02d8"
+  },
+  {
+   "productId": 736,
+   "usbPids": [
+    "02e0"
+   ],
+   "deviceName": "Razer Blade 16",
+   "variants": [
+    "736_0",
+    "736_129"
+   ],
+   "catalogKey": "0x02e0"
+  },
+  {
+   "productId": 737,
+   "usbPids": [
+    "02e1"
+   ],
+   "deviceName": "Razer Blade 18",
+   "variants": [
+    "737_0"
+   ],
+   "catalogKey": "0x02e1"
+  },
+  {
+   "productId": 739,
+   "usbPids": [
+    "02e3"
+   ],
+   "deviceName": "Razer Reclusa X Mini 65%",
+   "variants": [
+    "739_0"
+   ],
+   "catalogKey": "0x02e3"
+  },
+  {
+   "productId": 740,
+   "usbPids": [
+    "02e4"
+   ],
+   "deviceName": "Razer Huntsman V3 HE Magnetic Mini 65% 8KHz",
+   "variants": [
+    "740_0"
+   ],
+   "catalogKey": "0x02e4"
+  },
+  {
+   "productId": 741,
+   "usbPids": [
+    "02e5"
+   ],
+   "deviceName": "Razer Huntsman V3 Tenkeyless 8KHz",
+   "variants": [
+    "741_0",
+    "741_128",
+    "741_129"
+   ],
+   "catalogKey": "0x02e5"
+  },
+  {
+   "productId": 742,
+   "usbPids": [
+    "02e6"
+   ],
+   "deviceName": "RAZER HUNTSMAN V3 PRO LOW-PROFILE TENKEYLESS 8KHZ",
+   "variants": [
+    "742_0"
+   ],
+   "catalogKey": "0x02e6"
+  },
+  {
+   "productId": 746,
+   "usbPids": [
+    "02ea"
+   ],
+   "deviceName": "Razer Huntsman V3 HE Magnetic Tenkeyless 8KHz",
+   "variants": [
+    "746_0"
+   ],
+   "catalogKey": "0x02ea"
+  },
+  {
+   "productId": 747,
+   "usbPids": [
+    "02eb"
+   ],
+   "deviceName": "Tartarus Pro",
+   "variants": [
+    "747_0"
+   ],
+   "catalogKey": "0x02eb"
+  },
+  {
+   "productId": 752,
+   "usbPids": [
+    "02a5"
+   ],
+   "deviceName": null,
+   "variants": [
+    "752_0"
+   ],
+   "catalogKey": "0x02f0"
+  },
+  {
+   "productId": 756,
+   "usbPids": [
+    "02f4",
+    "02f5",
+    "02f6"
+   ],
+   "deviceName": "Razer Reclusa Mini 65%",
+   "variants": [
+    "756_0"
+   ],
+   "catalogKey": "0x02f4"
+  },
+  {
+   "productId": 769,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [],
+   "catalogKey": "0x0301"
+  },
+  {
+   "productId": 777,
+   "usbPids": [],
+   "deviceName": "RAZER KRAKEN BT SANRIO LIMITED EDITION",
+   "variants": [
+    "1328_0",
+    "1328_128",
+    "1332_0",
+    "1332_128",
+    "777_0"
+   ],
+   "catalogKey": "0x0309"
+  },
+  {
+   "productId": 778,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [
+    "778_0",
+    "778_128",
+    "778_129"
+   ],
+   "catalogKey": "0x030a"
+  },
+  {
+   "productId": 780,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [],
+   "catalogKey": "0x030c"
+  },
+  {
+   "productId": 781,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [],
+   "catalogKey": "0x030d"
+  },
+  {
+   "productId": 782,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [],
+   "catalogKey": "0x030e"
+  },
+  {
+   "productId": 783,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [],
+   "catalogKey": "0x030f"
+  },
+  {
+   "productId": 784,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [],
+   "catalogKey": "0x0310"
+  },
+  {
+   "productId": 790,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [],
+   "catalogKey": "0x0316"
+  },
+  {
+   "productId": 791,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [],
+   "catalogKey": "0x0317"
+  },
+  {
+   "productId": 1303,
+   "usbPids": [
+    "0517"
+   ],
+   "deviceName": "Razer Nommo Chroma",
+   "variants": [
+    "1303_0"
+   ],
+   "catalogKey": "0x0517"
+  },
+  {
+   "productId": 1304,
+   "usbPids": [
+    "022c",
+    "0518"
+   ],
+   "deviceName": "Razer Nommo Pro",
+   "variants": [
+    "1304_0"
+   ],
+   "catalogKey": "0x0518"
+  },
+  {
+   "productId": 1306,
+   "usbPids": [],
+   "deviceName": "RAZER NARI ULTIMATE",
+   "variants": [
+    "1306_0",
+    "1306_128",
+    "1306_129"
+   ],
+   "catalogKey": "0x051a"
+  },
+  {
+   "productId": 1308,
+   "usbPids": [],
+   "deviceName": "RAZER NARI",
+   "variants": [
+    "1308_0"
+   ],
+   "catalogKey": "0x051c"
+  },
+  {
+   "productId": 1310,
+   "usbPids": [],
+   "deviceName": "RAZER NARI ESSENTIAL",
+   "variants": [
+    "1310_0"
+   ],
+   "catalogKey": "0x051e"
+  },
+  {
+   "productId": 1312,
+   "usbPids": [],
+   "deviceName": "RAZER USB AUDIO CONTROLLER",
+   "variants": [
+    "1312_0"
+   ],
+   "catalogKey": "0x0520"
+  },
+  {
+   "productId": 1313,
+   "usbPids": [],
+   "deviceName": "Razer Kraken Kitty Edition",
+   "variants": [
+    "1313_0",
+    "1313_128",
+    "3865_0"
+   ],
+   "catalogKey": "0x0521"
+  },
+  {
+   "productId": 1318,
+   "usbPids": [],
+   "deviceName": "Razer Kraken X USB",
+   "variants": [
+    "1318_0"
+   ],
+   "catalogKey": "0x0526"
+  },
+  {
+   "productId": 1319,
+   "usbPids": [],
+   "deviceName": "RAZER KRAKEN ULTIMATE",
+   "variants": [
+    "1319_0"
+   ],
+   "catalogKey": "0x0527"
+  },
+  {
+   "productId": 1320,
+   "usbPids": [],
+   "deviceName": "RAZER BLACKSHARK V2 PRO",
+   "variants": [
+    "1320_0",
+    "1320_128",
+    "1320_129"
+   ],
+   "catalogKey": "0x0528"
+  },
+  {
+   "productId": 1321,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [],
+   "catalogKey": "0x0529"
+  },
+  {
+   "productId": 1325,
+   "usbPids": [
+    "052c"
+   ],
+   "deviceName": "RAZER KRAKEN V3 PRO",
+   "variants": [
+    "1325_0"
+   ],
+   "catalogKey": "0x052d"
+  },
+  {
+   "productId": 1328,
+   "usbPids": [],
+   "deviceName": "Razer Kraken BT Kitty Edition",
+   "variants": [
+    "1328_0",
+    "1328_128",
+    "1332_0",
+    "1332_128",
+    "777_0"
+   ],
+   "catalogKey": "0x0530"
+  },
+  {
+   "productId": 1330,
+   "usbPids": [],
+   "deviceName": "RAZER LEVIATHAN V2",
+   "variants": [
+    "1330_0"
+   ],
+   "catalogKey": "0x0532"
+  },
+  {
+   "productId": 1331,
+   "usbPids": [],
+   "deviceName": "RAZER KRAKEN V3 HYPERSENSE",
+   "variants": [
+    "1331_0"
+   ],
+   "catalogKey": "0x0533"
+  },
+  {
+   "productId": 1332,
+   "usbPids": [],
+   "deviceName": "RAZER KRAKEN BT SANRIO LIMITED EDITION",
+   "variants": [
+    "1328_0",
+    "1328_128",
+    "1332_0",
+    "1332_128",
+    "777_0"
+   ],
+   "catalogKey": "0x0534"
+  },
+  {
+   "productId": 1335,
+   "usbPids": [],
+   "deviceName": "Razer Kraken V3 X",
+   "variants": [
+    "1335_0",
+    "1335_128",
+    "1335_129",
+    "1335_130"
+   ],
+   "catalogKey": "0x0537"
+  },
+  {
+   "productId": 1337,
+   "usbPids": [],
+   "deviceName": "RAZER BARRACUDA PRO 2.4",
+   "variants": [
+    "1337_0"
+   ],
+   "catalogKey": "0x0539"
+  },
+  {
+   "productId": 1339,
+   "usbPids": [],
+   "deviceName": "Razer Barracuda 2.4",
+   "variants": [
+    "1339_0",
+    "1339_128",
+    "1339_129"
+   ],
+   "catalogKey": "0x053b"
+  },
+  {
+   "productId": 1342,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [
+    "1342_0"
+   ],
+   "catalogKey": "0x053e"
+  },
+  {
+   "productId": 1346,
+   "usbPids": [
+    "0542"
+   ],
+   "deviceName": "Razer Seiren V2 Pro",
+   "variants": [
+    "1346_0"
+   ],
+   "catalogKey": "0x0542"
+  },
+  {
+   "productId": 1347,
+   "usbPids": [
+    "0543"
+   ],
+   "deviceName": "Razer Seiren V2 X",
+   "variants": [
+    "1347_0"
+   ],
+   "catalogKey": "0x0543"
+  },
+  {
+   "productId": 1352,
+   "usbPids": [],
+   "deviceName": "Razer Leviathan V2 Pro",
+   "variants": [
+    "1352_0"
+   ],
+   "catalogKey": "0x0548"
+  },
+  {
+   "productId": 1353,
+   "usbPids": [],
+   "deviceName": "RAZER KRAKEN V3",
+   "variants": [
+    "1353_0"
+   ],
+   "catalogKey": "0x0549"
+  },
+  {
+   "productId": 1354,
+   "usbPids": [],
+   "deviceName": "Razer Leviathan V2 X",
+   "variants": [
+    "1354_0"
+   ],
+   "catalogKey": "0x054a"
+  },
+  {
+   "productId": 1364,
+   "usbPids": [],
+   "deviceName": "Razer Kitty V2 Pro",
+   "variants": [
+    "1364_0",
+    "1364_128"
+   ],
+   "catalogKey": "0x0554"
+  },
+  {
+   "productId": 1365,
+   "usbPids": [],
+   "deviceName": "RAZER BLACKSHARK V2 PRO",
+   "variants": [
+    "1365_0",
+    "1365_129"
+   ],
+   "catalogKey": "0x0555"
+  },
+  {
+   "productId": 1370,
+   "usbPids": [],
+   "deviceName": "RAZER NOMMO V2 PRO",
+   "variants": [
+    "1370_0"
+   ],
+   "catalogKey": "0x055a"
+  },
+  {
+   "productId": 1372,
+   "usbPids": [],
+   "deviceName": "RAZER NOMMO V2",
+   "variants": [
+    "1372_0"
+   ],
+   "catalogKey": "0x055c"
+  },
+  {
+   "productId": 1374,
+   "usbPids": [],
+   "deviceName": "RAZER NOMMO V2 X",
+   "variants": [
+    "1374_0"
+   ],
+   "catalogKey": "0x055e"
+  },
+  {
+   "productId": 1376,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [
+    "1376_0",
+    "1376_128",
+    "1376_129",
+    "1376_130",
+    "1376_131",
+    "1376_132",
+    "1376_133",
+    "1376_134"
+   ],
+   "catalogKey": "0x0560"
+  },
+  {
+   "productId": 1378,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [
+    "1378_0",
+    "1378_128",
+    "1378_129",
+    "1378_130",
+    "1378_131",
+    "1378_132",
+    "1378_133",
+    "1378_134",
+    "1378_137",
+    "1378_138",
+    "1406_0",
+    "1407_0"
+   ],
+   "catalogKey": "0x0562"
+  },
+  {
+   "productId": 1382,
+   "usbPids": [
+    "0566"
+   ],
+   "deviceName": "Razer WIRELESS CONTROL POD",
+   "variants": [
+    "1382_0",
+    "1382_128"
+   ],
+   "catalogKey": "0x0566"
+  },
+  {
+   "productId": 1383,
+   "usbPids": [],
+   "deviceName": "Razer Kraken V4 Pro",
+   "variants": [
+    "1383_0"
+   ],
+   "catalogKey": "0x0567"
+  },
+  {
+   "productId": 1386,
+   "usbPids": [
+    "056a"
+   ],
+   "deviceName": "Razer Seiren V3 Mini",
+   "variants": [
+    "1386_0",
+    "1386_128",
+    "1386_129"
+   ],
+   "catalogKey": "0x056a"
+  },
+  {
+   "productId": 1387,
+   "usbPids": [],
+   "deviceName": "Razer Kraken V4",
+   "variants": [
+    "1387_0",
+    "1387_128"
+   ],
+   "catalogKey": "0x056b"
+  },
+  {
+   "productId": 1389,
+   "usbPids": [],
+   "deviceName": "Razer Kraken V4 X",
+   "variants": [
+    "1389_0",
+    "1389_128",
+    "1389_129",
+    "1389_130",
+    "1389_131",
+    "1389_132",
+    "1389_133",
+    "1389_134",
+    "1389_135",
+    "1389_136"
+   ],
+   "catalogKey": "0x056d"
+  },
+  {
+   "productId": 1390,
+   "usbPids": [],
+   "deviceName": "RAZER BLACKSHARK V2 HYPERSPEED",
+   "variants": [
+    "1390_0",
+    "1390_128"
+   ],
+   "catalogKey": "0x056e"
+  },
+  {
+   "productId": 1391,
+   "usbPids": [
+    "056f"
+   ],
+   "deviceName": "Razer Seiren V3 Chroma",
+   "variants": [
+    "1391_0",
+    "1391_128",
+    "1391_129"
+   ],
+   "catalogKey": "0x056f"
+  },
+  {
+   "productId": 1392,
+   "usbPids": [],
+   "deviceName": "RAZER CLIO",
+   "variants": [
+    "1392_0"
+   ],
+   "catalogKey": "0x0570"
+  },
+  {
+   "productId": 1396,
+   "usbPids": [],
+   "deviceName": "Razer Barracuda X Chroma",
+   "variants": [
+    "1396_0",
+    "1396_128",
+    "1396_129",
+    "1396_130",
+    "1396_131"
+   ],
+   "catalogKey": "0x0574"
+  },
+  {
+   "productId": 1398,
+   "usbPids": [],
+   "deviceName": "Razer BlackShark V3 Pro",
+   "variants": [
+    "1398_0",
+    "1398_128",
+    "1398_129",
+    "1398_131",
+    "1398_132"
+   ],
+   "catalogKey": "0x0576"
+  },
+  {
+   "productId": 1401,
+   "usbPids": [],
+   "deviceName": "Razer BlackShark V3",
+   "variants": [
+    "1401_0",
+    "1401_128",
+    "1401_129",
+    "1401_130"
+   ],
+   "catalogKey": "0x0579"
+  },
+  {
+   "productId": 1404,
+   "usbPids": [],
+   "deviceName": "Razer BlackShark V3 X Hyperspeed",
+   "variants": [
+    "1404_0",
+    "1404_128",
+    "1404_129",
+    "1404_130"
+   ],
+   "catalogKey": "0x057c"
+  },
+  {
+   "productId": 1406,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [
+    "1378_0",
+    "1378_128",
+    "1378_129",
+    "1378_130",
+    "1378_131",
+    "1378_132",
+    "1378_133",
+    "1378_134",
+    "1378_137",
+    "1378_138",
+    "1406_0",
+    "1407_0"
+   ],
+   "catalogKey": "0x057e"
+  },
+  {
+   "productId": 1407,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [
+    "1378_0",
+    "1378_128",
+    "1378_129",
+    "1378_130",
+    "1378_131",
+    "1378_132",
+    "1378_133",
+    "1378_134",
+    "1378_137",
+    "1378_138",
+    "1406_0",
+    "1407_0"
+   ],
+   "catalogKey": "0x057f"
+  },
+  {
+   "productId": 1410,
+   "usbPids": [],
+   "deviceName": "Razer Kraken V3 X",
+   "variants": [
+    "1410_0"
+   ],
+   "catalogKey": "0x0582"
+  },
+  {
+   "productId": 1411,
+   "usbPids": [],
+   "deviceName": "Razer Barracuda Pro",
+   "variants": [
+    "1411_0"
+   ],
+   "catalogKey": "0x0583"
+  },
+  {
+   "productId": 1412,
+   "usbPids": [],
+   "deviceName": "Razer Barracuda 2.4",
+   "variants": [
+    "1412_0",
+    "1412_128",
+    "1412_129"
+   ],
+   "catalogKey": "0x0584"
+  },
+  {
+   "productId": 1415,
+   "usbPids": [],
+   "deviceName": "Razer Kraken Kitty V3 Pro",
+   "variants": [
+    "1415_0",
+    "1415_128",
+    "1415_129"
+   ],
+   "catalogKey": "0x0587"
+  },
+  {
+   "productId": 1418,
+   "usbPids": [],
+   "deviceName": null,
+   "variants": [
+    "1418_0",
+    "1418_128",
+    "1418_129"
+   ],
+   "catalogKey": "0x058a"
+  },
+  {
+   "productId": 1420,
+   "usbPids": [],
+   "deviceName": "Razer Hammerhead V3",
+   "variants": [
+    "1420_0",
+    "1420_128"
+   ],
+   "catalogKey": "0x058c"
+  },
+  {
+   "productId": 1422,
+   "usbPids": [],
+   "deviceName": "Razer Seiren V3 Pro",
+   "variants": [
+    "1422_0",
+    "1422_128"
+   ],
+   "catalogKey": "0x058e"
+  },
+  {
+   "productId": 1427,
+   "usbPids": [],
+   "deviceName": "Razer Madeline T1",
+   "variants": [
+    "1427_0"
+   ],
+   "catalogKey": "0x0593"
+  },
+  {
+   "productId": 1439,
+   "usbPids": [],
+   "deviceName": "Razer Kraken V4 X Sensa HD Haptics",
+   "variants": [
+    "1439_0"
+   ],
+   "catalogKey": "0x059f"
+  },
+  {
+   "productId": 1442,
+   "usbPids": [],
+   "deviceName": "RAZER CLIO X",
+   "variants": [
+    "1442_0"
+   ],
+   "catalogKey": "0x05a2"
+  },
+  {
+   "productId": 1443,
+   "usbPids": [],
+   "deviceName": "RAZER LEVIATHAN V2",
+   "variants": [
+    "1443_0"
+   ],
+   "catalogKey": "0x05a3"
+  },
+  {
+   "productId": 1444,
+   "usbPids": [],
+   "deviceName": "Razer Kraken Kitty V3 BT",
+   "variants": [
+    "1444_0",
+    "1444_128",
+    "1444_129"
+   ],
+   "catalogKey": "0x05a4"
+  },
+  {
+   "productId": 1446,
+   "usbPids": [],
+   "deviceName": "Razer Seiren V3 Pro",
+   "variants": [
+    "1446_0",
+    "1446_128",
+    "1446_129"
+   ],
+   "catalogKey": "0x05a6"
+  },
+  {
+   "productId": 1451,
+   "usbPids": [],
+   "deviceName": "RAZER MAKO",
+   "variants": [
+    "1451_0"
+   ],
+   "catalogKey": "0x05ab"
+  },
+  {
+   "productId": 1453,
+   "usbPids": [],
+   "deviceName": "RAZER MAKO X",
+   "variants": [
+    "1453_0"
+   ],
+   "catalogKey": "0x05ad"
+  },
+  {
+   "productId": 1459,
+   "usbPids": [],
+   "deviceName": "Razer Barracuda V2 X",
+   "variants": [
+    "1459_0",
+    "1459_128"
+   ],
+   "catalogKey": "0x05b3"
+  },
+  {
+   "productId": 1462,
+   "usbPids": [],
+   "deviceName": "Razer Kraken Kitty V3",
+   "variants": [
+    "1462_0",
+    "1462_128",
+    "1462_129"
+   ],
+   "catalogKey": "0x05b6"
+  },
+  {
+   "productId": 1465,
+   "usbPids": [],
+   "deviceName": "Razer Hammerhead V3 Chroma",
+   "variants": [
+    "1465_0"
+   ],
+   "catalogKey": "0x05b9"
+  }
+ ]
+}

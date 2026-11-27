@@ -1,0 +1,8 @@
+[package]
+name = "hid_probe"
+version = "0.2.1"
+edition = "2021"
+description = "Read-only Windows HID probe for the Rust Synapse device layer spike"
+
+[dependencies]
+windows = { version = "0.62.2", features = ["Win32_Foundation", "Win32_Devices_HumanInterfaceDevice", "Win32_Devices_DeviceAndDriverInstallation", "Win32_Security", "Win32_Storage_FileSystem"] }

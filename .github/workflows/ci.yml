@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main, preview]
+  pull_request:
+    branches: [main, preview]
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Run workspace unit tests
+        run: cargo test --lib --bins --workspace
+      - name: Check all targets
+        run: cargo check --workspace --all-targets
+      - name: Build release binaries
+        run: cargo build --release --bin rust-synapse --bin rsyn-snapshot
+      - name: Verify binary --version output
+        shell: pwsh
+        run: |
+          $v = (& .\target\release\rust-synapse.exe --version).Trim()
+          Write-Host "Built: $v"
+          if ($v -notmatch '^rust-synapse\s+[0-9]+\.[0-9]+\.[0-9]+') { exit 1 }

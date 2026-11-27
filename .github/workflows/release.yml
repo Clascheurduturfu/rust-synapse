@@ -1,0 +1,130 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: Release channel (stable -> main, preview -> preview)
+        required: true
+        type: choice
+        options:
+          - stable
+          - preview
+      notes:
+        description: Optional extra release notes
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ inputs.channel }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: windows-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RELEASE_CHANNEL: ${{ inputs.channel }}
+      BRANCH_NAME: ${{ github.ref_name }}
+      TARGET_SHA: ${{ github.sha }}
+      REPO_SLUG: ${{ github.repository }}
+      INPUT_NOTES: ${{ inputs.notes }}
+    steps:
+      - name: Guard branch/channel match
+        shell: pwsh
+        run: |
+          $ch = $env:RELEASE_CHANNEL
+          $ref = $env:BRANCH_NAME
+          if ($ch -eq 'stable' -and $ref -ne 'main') {
+            throw "Stable releases must be dispatched from 'main' (got '$ref')."
+          }
+          if ($ch -eq 'preview' -and $ref -ne 'preview') {
+            throw "Preview releases must be dispatched from 'preview' (got '$ref')."
+          }
+
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Run workspace unit tests
+        run: cargo test --lib --bins --workspace
+
+      - name: Package release archive & SHA256SUMS
+        shell: pwsh
+        run: |
+          .\scripts\package-release.ps1 -OutDir "$env:RUNNER_TEMP\rsyn-dist"
+          $exeVer = (& .\target\release\rust-synapse.exe --version).Trim() -replace '^rust-synapse\s+', ''
+          $ch = $env:RELEASE_CHANNEL
+          if ($ch -eq 'stable' -and $exeVer -match '-') {
+            throw "Stable release requires a final SemVer without prerelease suffix (got '$exeVer')."
+          }
+          if ($ch -eq 'preview' -and $exeVer -notmatch '-') {
+            throw "Preview release requires a prerelease SemVer suffix (got '$exeVer')."
+          }
+          "VERSION=$exeVer" | Out-File -FilePath $env:GITHUB_ENV -Append
+          "TAG=v$exeVer" | Out-File -FilePath $env:GITHUB_ENV -Append
+          "ASSET_NAME=rust-synapse-$exeVer-windows-x86_64.zip" | Out-File -FilePath $env:GITHUB_ENV -Append
+
+      - name: Create draft release, upload assets, verify, and publish
+        shell: pwsh
+        run: |
+          $ch = $env:RELEASE_CHANNEL
+          $tag = $env:TAG
+          $dist = "$env:RUNNER_TEMP\rsyn-dist"
+          $zipPath = Join-Path $dist $env:ASSET_NAME
+          $sumsPath = Join-Path $dist 'SHA256SUMS.txt'
+          $expectedHash = ((Get-Content $sumsPath -Raw).Trim() -split '\s+')[0].ToLowerInvariant()
+          $expectedSize = (Get-Item $zipPath).Length
+
+          $notesFile = Join-Path $env:RUNNER_TEMP 'release-notes.md'
+          $extra = if ($env:INPUT_NOTES) { $env:INPUT_NOTES.Trim() } else { "" }
+          $body = if ($extra) { "$extra`n`n" } else { "" }
+          $body += "**Checksums (`SHA256SUMS.txt`):**`n``````text`n$(Get-Content $sumsPath -Raw)``````"
+          Set-Content -LiteralPath $notesFile -Value $body -Encoding UTF8
+
+          $createArgs = @('release', 'create', $tag, '--draft', '--target', $env:TARGET_SHA, '--title', "Rust Synapse $tag", '--notes-file', $notesFile)
+          if ($ch -eq 'preview') {
+            $createArgs += '--prerelease'
+          }
+          gh @createArgs
+          if ($LASTEXITCODE -ne 0) { throw "Failed to create draft release $tag" }
+
+          gh release upload $tag $zipPath $sumsPath --clobber
+          if ($LASTEXITCODE -ne 0) { throw "Failed to upload assets to $tag" }
+
+          $verifyDir = Join-Path $env:RUNNER_TEMP 'rsyn-verify'
+          New-Item -ItemType Directory -Path $verifyDir -Force | Out-Null
+          gh release download $tag --dir $verifyDir --pattern $env:ASSET_NAME --clobber
+          if ($LASTEXITCODE -ne 0) { throw "Failed to download uploaded asset for verification" }
+          $dlPath = Join-Path $verifyDir $env:ASSET_NAME
+          $dlHash = (Get-FileHash -LiteralPath $dlPath -Algorithm SHA256).Hash.ToLowerInvariant()
+          $dlSize = (Get-Item $dlPath).Length
+          if ($dlSize -ne $expectedSize -or $dlHash -ne $expectedHash) {
+            throw "Uploaded asset mismatch: size $dlSize/$expectedSize hash $dlHash/$expectedHash"
+          }
+
+          $editArgs = @('release', 'edit', $tag, '--draft=false')
+          if ($ch -eq 'stable') {
+            $editArgs += '--latest'
+          } else {
+            $editArgs += '--latest=false'
+          }
+          gh @editArgs
+          if ($LASTEXITCODE -ne 0) { throw "Failed to publish release $tag" }
+
+          $apiRel = gh api "repos/$($env:REPO_SLUG)/releases/tags/$tag" | ConvertFrom-Json
+          if ($apiRel.draft) { throw "Release $tag is still marked draft!" }
+
+          if ($ch -eq 'preview') {
+            $all = gh api "repos/$($env:REPO_SLUG)/releases?per_page=30" | ConvertFrom-Json
+            foreach ($r in $all) {
+              if (-not $r.draft -and $r.prerelease -and $r.tag_name -ne $tag -and $r.tag_name -match '^v[0-9]+\.[0-9]+\.[0-9]+-') {
+                Write-Host "Cleaning superseded preview release record: $($r.tag_name)"
+                gh api -X DELETE "repos/$($env:REPO_SLUG)/releases/$($r.id)" | Out-Null
+              }
+            }
+          }
