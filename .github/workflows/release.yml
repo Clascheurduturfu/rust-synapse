@@ -81,9 +81,12 @@ jobs:
           $expectedSize = (Get-Item $zipPath).Length
 
           $notesFile = Join-Path $env:RUNNER_TEMP 'release-notes.md'
+          $sumsRaw = (Get-Content $sumsPath -Raw).TrimEnd()
           $extra = if ($env:INPUT_NOTES) { $env:INPUT_NOTES.Trim() } else { "" }
+          $bt = [char]96
+          $fence = "$bt$bt$bt"
           $body = if ($extra) { "$extra`n`n" } else { "" }
-          $body += "**Checksums (`SHA256SUMS.txt`):**`n``````text`n$(Get-Content $sumsPath -Raw)``````"
+          $body += "**Checksums (${bt}SHA256SUMS.txt${bt}):**`n${fence}text`n$sumsRaw`n$fence"
           Set-Content -LiteralPath $notesFile -Value $body -Encoding UTF8
 
           $createArgs = @('release', 'create', $tag, '--draft', '--target', $env:TARGET_SHA, '--title', "Rust Synapse $tag", '--notes-file', $notesFile)

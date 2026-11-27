@@ -12,11 +12,16 @@ fn main() -> eframe::Result<()> {
         return Ok(());
     }
 
+    let mut viewport = egui::ViewportBuilder::default()
+        .with_title(format!("Rust Synapse v{}", env!("CARGO_PKG_VERSION")))
+        .with_inner_size([1280.0, 800.0])
+        .with_min_inner_size([1040.0, 660.0]);
+    if let Ok(icon) = eframe::icon_data::from_png_bytes(include_bytes!("../../../assets/icon.png")) {
+        viewport = viewport.with_icon(std::sync::Arc::new(icon));
+    }
+
     let options = eframe::NativeOptions {
-        viewport: egui::ViewportBuilder::default()
-            .with_title(format!("Rust Synapse v{}", env!("CARGO_PKG_VERSION")))
-            .with_inner_size([1280.0, 800.0])
-            .with_min_inner_size([1040.0, 660.0]),
+        viewport,
         ..Default::default()
     };
 
