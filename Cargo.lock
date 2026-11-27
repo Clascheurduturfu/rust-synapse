@@ -2798,7 +2798,7 @@ dependencies = [
 
 [[package]]
 name = "rsyn-app"
-version = "0.1.0"
+version = "0.1.1-beta.1"
 dependencies = [
  "eframe",
  "egui",
@@ -2815,7 +2815,7 @@ dependencies = [
 
 [[package]]
 name = "rsyn-core"
-version = "0.1.0"
+version = "0.1.1-beta.1"
 dependencies = [
  "serde",
  "thiserror 2.0.21",
@@ -2825,7 +2825,7 @@ dependencies = [
 
 [[package]]
 name = "rsyn-input"
-version = "0.1.0"
+version = "0.1.1-beta.1"
 dependencies = [
  "arc-swap",
  "crossbeam-channel",
@@ -2836,7 +2836,7 @@ dependencies = [
 
 [[package]]
 name = "rsyn-snapshot"
-version = "0.1.0"
+version = "0.1.1-beta.1"
 dependencies = [
  "hidapi",
  "rsyn-core",
